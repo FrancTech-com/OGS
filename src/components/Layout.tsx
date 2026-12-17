@@ -5,8 +5,9 @@ import { Footer } from './Footer';
 
 const ROUTE_TITLES: Record<string, string> = {
   '/': 'Oyoma General Stores (U) Ltd | Proud Makers of Kabisa Kombucha — Parombo, Nebbi',
-  '/brands': 'Our Brands | Kabisa Kombucha, Gold Force, CHezo, Voyage & More — OGS Uganda',
-  '/about': 'About Us & UNBS Quality Plant | Oyoma General Stores (U) Ltd — Parombo',
+  '/products': 'Our Products | Kabisa Kombucha, Gold Force, CHezo, Voyage & More — OGS Uganda',
+  '/brands': 'Our Products | Kabisa Kombucha, Gold Force, CHezo, Voyage & More — OGS Uganda',
+  '/about': 'About Us & Quality Standards | Oyoma General Stores (U) Ltd — Parombo',
   '/branches': '13+ Branches & Distribution Network | Oyoma General Stores (U) Ltd',
   '/careers': 'Careers & Industrial Internships | Oyoma General Stores (U) Ltd — Parombo, Nebbi',
   '/contact': 'Contact, Wholesale & Distributorship | Oyoma General Stores (U) Ltd',

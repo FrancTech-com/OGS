@@ -21,6 +21,10 @@ export interface CompanyInfoState {
   unbsStandard: string;
   unbsValidity: string;
   hqCoords: { lat: number; lng: number };
+  socials: {
+    facebook: string;
+    tiktok: string;
+  };
 }
 
 export interface ImpactStatItem {
@@ -82,13 +86,14 @@ const DEFAULT_ANNOUNCEMENTS: CmsAnnouncement[] = [
   },
 ];
 
-const STORAGE_KEY = 'ogs_cms_state_v2';
+const STORAGE_KEY = 'ogs_cms_state_v3';
 
 const getInitialDefaultState = (): CmsState => ({
   company: {
     ...COMPANY_INFO,
     phones: [...COMPANY_INFO.phones],
     hqCoords: { ...COMPANY_INFO.hqCoords },
+    socials: { ...COMPANY_INFO.socials },
   },
   stats: IMPACT_STATS.map((s) => ({ ...s })),
   beverages: BEVERAGES.map((b) => ({
@@ -135,7 +140,16 @@ export const CmsProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         const parsed = JSON.parse(saved) as Partial<CmsState>;
         const defaults = getInitialDefaultState();
         return {
-          company: parsed.company ?? defaults.company,
+          company: parsed.company
+            ? {
+                ...defaults.company,
+                ...parsed.company,
+                socials: {
+                  ...defaults.company.socials,
+                  ...(parsed.company.socials ?? {}),
+                },
+              }
+            : defaults.company,
           stats: Array.isArray(parsed.stats) && parsed.stats.length ? parsed.stats : defaults.stats,
           beverages:
             Array.isArray(parsed.beverages) && parsed.beverages.length

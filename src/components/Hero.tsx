@@ -39,10 +39,10 @@ export const Hero: React.FC = () => {
 
             <div className="mt-8 flex flex-wrap items-center gap-3.5">
               <Link
-                to="/brands"
+                to="/products"
                 className="inline-flex items-center justify-center rounded-lg bg-[#EAB938] px-7 py-3.5 text-sm font-bold text-[#081C07] transition-colors hover:bg-[#F4D271]"
               >
-                Explore Our {beverages.length} Brands
+                Explore Our {beverages.length} Products
               </Link>
               <Link
                 to="/contact"

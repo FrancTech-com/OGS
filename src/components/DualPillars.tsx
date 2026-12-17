@@ -62,10 +62,10 @@ export const DualPillars: React.FC = () => {
 
             <div className="mt-7 border-t border-[#F1EFE9] pt-5">
               <Link
-                to="/brands"
+                to="/products"
                 className="inline-block text-sm font-bold text-[#0E310B] underline decoration-[#D0C9BC] underline-offset-4 transition-colors hover:text-[#1E5818]"
               >
-                Explore Beverage Portfolio
+                Explore Our Products
               </Link>
             </div>
           </div>

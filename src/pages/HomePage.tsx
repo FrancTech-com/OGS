@@ -11,6 +11,7 @@ import {
 } from 'lucide-react';
 import { Hero } from '../components/Hero';
 import { UgandaCorridorMap } from '../components/UgandaCorridorMap';
+import { SocialLinks } from '../components/SocialLinks';
 import { useCms } from '../context/CmsContext';
 
 export const HomePage: React.FC = () => {
@@ -34,17 +35,12 @@ export const HomePage: React.FC = () => {
       {activeAnnouncements.length > 0 && (
         <section className="border-b border-[#E3DFD6] bg-white py-6">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <div className="mb-3 flex items-center justify-between gap-3">
+            <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
               <div className="inline-flex items-center gap-2 text-xs font-bold tracking-wider text-[#0E310B] uppercase">
                 <Megaphone className="h-4 w-4 text-[#A87914]" />
-                Latest OGS Updates &amp; Notices
+                Latest Updates &amp; Notices
               </div>
-              <Link
-                to="/admin"
-                className="text-xs font-semibold text-[#5E675C] underline underline-offset-4 hover:text-[#0E310B]"
-              >
-                Manage in CMS
-              </Link>
+              <SocialLinks variant="light" compact />
             </div>
             <div className="grid gap-4 md:grid-cols-3">
               {activeAnnouncements.slice(0, 3).map((item) => (
@@ -69,16 +65,16 @@ export const HomePage: React.FC = () => {
         </section>
       )}
 
-      {/* Section 1: Signature Brands Preview -> /brands */}
+      {/* Section 1: Our Products Preview -> /products */}
       <section className="bg-[#F8F7F4] py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col justify-between gap-5 md:flex-row md:items-end">
             <div className="max-w-2xl">
               <p className="text-xs font-bold tracking-wider text-[#1E5818] uppercase">
-                Our Flagship Portfolio
+                Our Products
               </p>
               <h2 className="mt-2 font-display text-3xl font-bold text-[#0E310B] sm:text-4xl">
-                Six Signature Alcoholic Kombucha Brands
+                Six Signature Alcoholic Kombucha Drinks
               </h2>
               <p className="mt-3 text-base leading-relaxed text-[#353D34]">
                 Crafted with fresh Ugandan ginger and natural botanicals at our Parombo facility,
@@ -86,10 +82,10 @@ export const HomePage: React.FC = () => {
               </p>
             </div>
             <Link
-              to="/brands"
+              to="/products"
               className="inline-flex shrink-0 items-center justify-center rounded-lg bg-[#0E310B] px-6 py-3 text-xs font-bold text-white transition-colors hover:bg-[#1E5818]"
             >
-              View All {beverages.length} Brands
+              View All {beverages.length} Products
             </Link>
           </div>
 
@@ -122,7 +118,7 @@ export const HomePage: React.FC = () => {
                   {featuredBeverages.map((drink) => (
                     <Link
                       key={drink.id}
-                      to={`/brands?product=${drink.id}`}
+                      to={`/products?product=${drink.id}`}
                       className="group flex flex-col items-center rounded-xl border border-[#E3DFD6] bg-[#F8F7F4] p-3 text-center transition-colors hover:border-[#0E310B]"
                     >
                       <img

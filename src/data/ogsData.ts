@@ -47,6 +47,10 @@ export const COMPANY_INFO = {
   unbsStandard: 'UNBS Certified',
   unbsValidity: 'Quality certified by the Uganda National Bureau of Standards',
   hqCoords: { lat: 2.2975, lng: 31.1197 },
+  socials: {
+    facebook: 'https://www.facebook.com/search/top/?q=Oyoma%20General%20Stores%20Ltd',
+    tiktok: 'https://www.tiktok.com/search?q=Oyoma%20General%20Stores',
+  },
 };
 
 export const IMPACT_STATS = [

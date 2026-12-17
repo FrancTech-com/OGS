@@ -53,10 +53,10 @@ export const BrandPortfolio: React.FC = () => {
         <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
           <div className="max-w-2xl">
             <p className="text-xs font-bold tracking-wider text-[#1E5818] uppercase">
-              Full Product Portfolio
+              Our Products
             </p>
             <h2 className="mt-2 font-display text-3xl font-bold text-[#0E310B] sm:text-4xl">
-              Six Signature Alcoholic Kombucha Brands
+              Signature Alcoholic Kombucha Drinks
             </h2>
             <p className="mt-3 text-base leading-relaxed text-[#353D34]">
               Fermented, tested, and sealed at our Parombo facility in Nebbi District using fresh
@@ -68,7 +68,7 @@ export const BrandPortfolio: React.FC = () => {
           <div className="flex flex-wrap gap-2">
             {(
               [
-                { key: 'all', label: `All ${beverages.length} Brands` },
+                { key: 'all', label: `All ${beverages.length} Products` },
                 { key: 'unbs', label: 'UNBS Certified' },
                 { key: 'ginger', label: 'Ginger & Bold' },
                 { key: 'fruity', label: 'Berry & Social' },

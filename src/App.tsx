@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom';
+import { BrowserRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import { CmsProvider } from './context/CmsContext';
 import { AgeGate } from './components/AgeGate';
 import { Layout } from './components/Layout';
@@ -38,7 +38,8 @@ function AppRoutes() {
       <Routes>
         <Route element={<Layout />}>
           <Route path="/" element={<HomePage />} />
-          <Route path="/brands" element={<BrandsPage />} />
+          <Route path="/products" element={<BrandsPage />} />
+          <Route path="/brands" element={<Navigate to="/products" replace />} />
           <Route path="/about" element={<AboutQualityPage />} />
           <Route path="/branches" element={<BranchesPage />} />
           <Route path="/careers" element={<CareersPage />} />

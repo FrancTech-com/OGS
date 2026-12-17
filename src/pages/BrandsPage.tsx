@@ -11,10 +11,10 @@ export const BrandsPage: React.FC = () => {
   return (
     <>
       <PageHeader
-        breadcrumb="Our Brands"
-        eyebrow="Alcoholic Kombucha Collection · Parombo Brewery"
+        breadcrumb="Our Products"
+        eyebrow="Our Products · Parombo Brewery"
         title="Six Signature Drinks. UNBS Certified."
-        description="Explore the complete Oyoma General Stores (U) Ltd beverage range — from flagship ginger-infused Kabisa Kombucha to Gold Force, CHezo, Voyage, Riziki, and Nile Fun."
+        description="Explore the complete Oyoma General Stores (U) Ltd product range — from flagship ginger-infused Kabisa Kombucha to Gold Force, CHezo, Voyage, Riziki, and Nile Fun."
         rightSlot={
           <div className="rounded-xl border border-[#EAB938]/35 bg-[#154211] p-5">
             <div className="flex items-start gap-4">

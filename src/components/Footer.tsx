@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { MapPin, PhoneCall, Mail } from 'lucide-react';
 import { useCms } from '../context/CmsContext';
+import { SocialLinks } from './SocialLinks';
 
 export const Footer: React.FC = () => {
   const {
@@ -38,6 +39,13 @@ export const Footer: React.FC = () => {
               Council for Uganda and neighboring East Africa.
             </p>
 
+            <div className="mt-5">
+              <div className="mb-2 text-[11px] font-bold tracking-wider text-[#EAB938] uppercase">
+                Follow Us
+              </div>
+              <SocialLinks variant="dark" compact />
+            </div>
+
             <div className="mt-5 inline-flex items-center gap-3 rounded-lg border border-white/15 bg-[#0E310B] px-3.5 py-2.5">
               <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded bg-white p-1">
                 <img
@@ -57,16 +65,16 @@ export const Footer: React.FC = () => {
             </div>
           </div>
 
-          {/* Beverages Links */}
+          {/* Products Links */}
           <div className="sm:col-span-4 lg:col-span-3">
             <h3 className="text-xs font-bold tracking-wider text-[#EAB938] uppercase">
-              Our Beverages
+              Featured Products
             </h3>
             <ul className="mt-4 space-y-2.5 text-sm text-white/80">
               {beverages.map((b) => (
                 <li key={b.id}>
                   <Link
-                    to={`/brands?product=${b.id}`}
+                    to={`/products?product=${b.id}`}
                     className="transition-colors hover:text-[#EAB938]"
                   >
                     {b.name}
@@ -88,8 +96,8 @@ export const Footer: React.FC = () => {
                 </Link>
               </li>
               <li>
-                <Link to="/brands" className="transition-colors hover:text-[#EAB938]">
-                  Our Brands
+                <Link to="/products" className="transition-colors hover:text-[#EAB938]">
+                  Our Products
                 </Link>
               </li>
               <li>

@@ -9,6 +9,7 @@ import {
   Clock,
 } from 'lucide-react';
 import { useCms } from '../context/CmsContext';
+import { SocialLinks } from './SocialLinks';
 
 interface ContactSectionProps {
   preselectedProduct?: string;
@@ -129,6 +130,16 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ preselectedProdu
                     {company.email}
                   </a>
                 </div>
+              </div>
+
+              <div className="rounded-xl border border-[#E3DFD6] bg-white p-5">
+                <div className="text-xs font-bold tracking-wide text-[#5E675C] uppercase">
+                  Social Media · Official Pages
+                </div>
+                <p className="mt-1 mb-3 text-xs text-[#353D34]">
+                  Follow Oyoma General Stores (U) Ltd for promotions, events, and new releases:
+                </p>
+                <SocialLinks variant="light" />
               </div>
             </div>
           </div>

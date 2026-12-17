@@ -153,7 +153,11 @@ export const AdminCmsPage: React.FC = () => {
   };
 
   const openSettingsTab = () => {
-    setCompanyDraft({ ...state.company, phones: [...state.company.phones] });
+    setCompanyDraft({
+      ...state.company,
+      phones: [...state.company.phones],
+      socials: { ...state.company.socials },
+    });
     setStatsDraft(state.stats.map((s) => ({ ...s })));
     setActiveTab('settings');
   };
@@ -256,11 +260,11 @@ export const AdminCmsPage: React.FC = () => {
 
   const navItems: Array<{ id: CmsTab; label: string; count?: number; icon: React.ComponentType<{ className?: string }> }> = [
     { id: 'overview', label: 'Overview', icon: LayoutDashboard },
-    { id: 'beverages', label: 'Beverage Brands', count: state.beverages.length, icon: Wine },
+    { id: 'beverages', label: 'Our Products', count: state.beverages.length, icon: Wine },
     { id: 'jobs', label: 'Jobs & Internships', count: state.jobs.length, icon: Briefcase },
-    { id: 'announcements', label: 'Notices & Promos', count: state.announcements.length, icon: Megaphone },
+    { id: 'announcements', label: 'Latest Updates', count: state.announcements.length, icon: Megaphone },
     { id: 'branches', label: 'Branches & Map', count: state.branches.length, icon: MapPin },
-    { id: 'settings', label: 'Company & Contacts', icon: Settings },
+    { id: 'settings', label: 'Company & Socials', icon: Settings },
   ];
 
   return (
@@ -371,7 +375,7 @@ export const AdminCmsPage: React.FC = () => {
               <div className="space-y-6">
                 <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
                   <div className="rounded-2xl border border-[#E3DFD6] bg-white p-5">
-                    <div className="text-xs font-bold text-[#5E675C] uppercase">Beverage Brands</div>
+                    <div className="text-xs font-bold text-[#5E675C] uppercase">Our Products</div>
                     <div className="mt-2 font-display text-3xl font-extrabold text-[#0E310B]">
                       {state.beverages.length}
                     </div>
@@ -513,10 +517,10 @@ export const AdminCmsPage: React.FC = () => {
                 <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#F1EFE9] pb-4">
                   <div>
                     <h2 className="font-display text-xl font-bold text-[#0E310B]">
-                      Beverage Brands ({state.beverages.length})
+                      Our Products ({state.beverages.length})
                     </h2>
                     <p className="text-xs text-[#5E675C]">
-                      Add, update, or remove drinks shown on the Home page and Brands page.
+                      Add, update, or remove products shown on the Home page and Our Products page.
                     </p>
                   </div>
                   <button
@@ -988,6 +992,46 @@ export const AdminCmsPage: React.FC = () => {
                         onChange={(e) =>
                           setCompanyDraft({ ...companyDraft, hqAddress: e.target.value })
                         }
+                        className="mt-1.5 w-full rounded-lg border border-[#D0C9BC] bg-[#F8F7F4] px-3.5 py-2.5 text-sm focus:border-[#0E310B] focus:bg-white focus:outline-none"
+                      />
+                    </div>
+                    <div>
+                      <label className="block text-xs font-bold text-[#0E310B]">
+                        Facebook Page URL
+                      </label>
+                      <input
+                        type="url"
+                        value={companyDraft.socials?.facebook || ''}
+                        onChange={(e) =>
+                          setCompanyDraft({
+                            ...companyDraft,
+                            socials: {
+                              facebook: e.target.value,
+                              tiktok: companyDraft.socials?.tiktok || '',
+                            },
+                          })
+                        }
+                        placeholder="https://www.facebook.com/yourpage"
+                        className="mt-1.5 w-full rounded-lg border border-[#D0C9BC] bg-[#F8F7F4] px-3.5 py-2.5 text-sm focus:border-[#0E310B] focus:bg-white focus:outline-none"
+                      />
+                    </div>
+                    <div>
+                      <label className="block text-xs font-bold text-[#0E310B]">
+                        TikTok Profile URL
+                      </label>
+                      <input
+                        type="url"
+                        value={companyDraft.socials?.tiktok || ''}
+                        onChange={(e) =>
+                          setCompanyDraft({
+                            ...companyDraft,
+                            socials: {
+                              facebook: companyDraft.socials?.facebook || '',
+                              tiktok: e.target.value,
+                            },
+                          })
+                        }
+                        placeholder="https://www.tiktok.com/@oyomageneralstores"
                         className="mt-1.5 w-full rounded-lg border border-[#D0C9BC] bg-[#F8F7F4] px-3.5 py-2.5 text-sm focus:border-[#0E310B] focus:bg-white focus:outline-none"
                       />
                     </div>
