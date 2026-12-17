@@ -8,7 +8,7 @@ type FilterKey = 'all' | 'unbs' | 'ginger' | 'fruity';
 
 export const BrandPortfolio: React.FC = () => {
   const {
-    state: { beverages, company },
+    state: { beverages },
   } = useCms();
   const [filter, setFilter] = useState<FilterKey>('all');
   const [selectedProduct, setSelectedProduct] = useState<BeverageProduct | null>(null);
@@ -132,8 +132,7 @@ export const BrandPortfolio: React.FC = () => {
                   className="h-9 w-auto shrink-0 object-contain"
                 />
                 <span>
-                  Uganda National Bureau of Standards Certified ({company.unbsStandard}) · Strictly
-                  18+
+                  Certified by Uganda National Bureau of Standards · Strictly 18+
                 </span>
               </div>
             </div>
@@ -151,29 +150,13 @@ export const BrandPortfolio: React.FC = () => {
               <div
                 className={`relative flex h-76 items-center justify-center bg-gradient-to-b ${product.pedestalBg} px-6 pt-8 pb-6`}
               >
-                <div className="absolute inset-x-4 top-4 flex items-center justify-between gap-2">
-                  <span
-                    className="inline-flex items-center gap-1.5 rounded px-2.5 py-1 text-[10px] font-bold tracking-wide uppercase"
-                    style={{
-                      backgroundColor: product.isFlagship ? '#0E310B' : 'rgba(255,255,255,0.94)',
-                      color: product.isFlagship ? '#EAB938' : '#0E310B',
-                    }}
-                  >
-                    {product.unbsCertified && (
-                      <img
-                        src="/images/unbs-logo.png"
-                        alt="UNBS"
-                        className="h-4 w-auto object-contain"
-                      />
-                    )}
-                    {product.badgeText}
-                  </span>
-                  {product.unbsCode && (
-                    <span className="rounded bg-white/90 px-2 py-0.5 text-[10px] font-bold text-[#353D34]">
-                      {product.unbsCode}
+                {product.isFlagship && (
+                  <div className="absolute top-4 left-4">
+                    <span className="inline-flex items-center rounded bg-[#0E310B] px-2.5 py-1 text-[10px] font-bold tracking-wide text-[#EAB938] uppercase">
+                      Flagship Brand
                     </span>
-                  )}
-                </div>
+                  </div>
+                )}
 
                 <div className="pointer-events-none absolute bottom-5 h-4 w-24 rounded-full bg-black/15 blur-md" />
 
@@ -257,7 +240,7 @@ export const BrandPortfolio: React.FC = () => {
                       alt="UNBS Official Logo"
                       className="h-6 w-auto object-contain"
                     />
-                    <span>UNBS Certified · {selectedProduct.unbsCode}</span>
+                    <span>UNBS Quality Certified</span>
                   </div>
                 )}
               </div>

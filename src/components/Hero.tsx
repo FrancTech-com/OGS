@@ -5,8 +5,9 @@ import { useCms } from '../context/CmsContext';
 
 export const Hero: React.FC = () => {
   const {
-    state: { company, stats, beverages },
+    state: { stats, beverages },
   } = useCms();
+
   return (
     <section
       id="top"
@@ -16,14 +17,10 @@ export const Hero: React.FC = () => {
         <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
           {/* Left Column: Direct Corporate Positioning */}
           <div className="lg:col-span-7">
-            <div className="inline-flex flex-wrap items-center gap-2.5 rounded-lg border border-[#EAB938]/40 bg-[#154211] px-3.5 py-2">
-              <img
-                src="/images/unbs-logo.png"
-                alt="UNBS Quality Certified Mark"
-                className="h-7 w-auto object-contain"
-              />
+            <div className="inline-flex items-center gap-2 rounded-md border border-[#EAB938]/40 bg-[#154211] px-3.5 py-1.5">
+              <MapPin className="h-4 w-4 text-[#EAB938]" />
               <span className="text-xs font-bold tracking-wide text-[#F4D271] uppercase">
-                UNBS Certified ({company.unbsStandard}) · Parombo Town Council, Nebbi
+                Parombo Town Council · Nebbi District, Uganda
               </span>
             </div>
 
@@ -40,7 +37,6 @@ export const Hero: React.FC = () => {
               merchandise and regional trade network.
             </p>
 
-            {/* Clean Buttons (No decorative arrows) */}
             <div className="mt-8 flex flex-wrap items-center gap-3.5">
               <Link
                 to="/brands"
@@ -56,20 +52,19 @@ export const Hero: React.FC = () => {
               </Link>
             </div>
 
-            {/* Grounded Trust Facts */}
             <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2.5 text-xs font-medium text-white/80">
               <span className="inline-flex items-center gap-2">
                 <CheckCircle2 className="h-4 w-4 text-[#EAB938]" />
                 Natural Ugandan Ginger &amp; Botanicals
               </span>
               <span className="inline-flex items-center gap-2">
-                <MapPin className="h-4 w-4 text-[#EAB938]" />
-                13+ Branches + DR Congo &amp; South Sudan Trade
+                <CheckCircle2 className="h-4 w-4 text-[#EAB938]" />
+                UNBS Certified Quality · 13+ Branches Nationwide
               </span>
             </div>
           </div>
 
-          {/* Right Column: Clean Flagship Kabisa Studio Showcase */}
+          {/* Right Column: Clean Flagship Kabisa Showcase */}
           <div className="lg:col-span-5">
             <div className="mx-auto max-w-md overflow-hidden rounded-2xl border border-white/15 bg-[#081C07] shadow-2xl lg:max-w-none">
               <div className="relative">
@@ -82,7 +77,7 @@ export const Hero: React.FC = () => {
                   <div className="flex items-center justify-between gap-3">
                     <div>
                       <p className="text-[11px] font-bold tracking-wider text-[#EAB938] uppercase">
-                        Flagship Product · {company.unbsStandard}
+                        Flagship Brew · Parombo, Nebbi
                       </p>
                       <p className="mt-0.5 font-display text-lg font-bold text-white">
                         Kabisa Alcoholic Kombucha

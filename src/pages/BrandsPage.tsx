@@ -27,7 +27,7 @@ export const BrandsPage: React.FC = () => {
               </div>
               <div>
                 <div className="text-xs font-bold tracking-wide text-[#EAB938] uppercase">
-                  Quality Standard {company.unbsStandard}
+                  Quality Assured
                 </div>
                 <p className="mt-1 text-sm font-bold text-white">
                   Uganda National Bureau of Standards

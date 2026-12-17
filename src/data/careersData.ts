@@ -74,7 +74,7 @@ export const JOB_OPENINGS: JobOpening[] = [
     experience: '2+ Years Experience',
     featured: true,
     summary:
-      'Safeguard UNBS US 2037:2024 product compliance across every batch of Kabisa, Gold Force, CHezo, Voyage, Riziki, and Nile Fun from raw ginger infusion to final bottling.',
+      'Safeguard UNBS quality compliance across every batch of Kabisa, Gold Force, CHezo, Voyage, Riziki, and Nile Fun from raw ginger infusion to final bottling.',
     responsibilities: [
       'Conduct routine pH, Brix, clarity, microbiological, and sensory checks during fermentation and bottling.',
       'Maintain strict GMP hygiene standards, CIP sanitization logs, and UNBS compliance documentation.',
@@ -83,7 +83,7 @@ export const JOB_OPENINGS: JobOpening[] = [
     ],
     requirements: [
       'Diploma or Bachelor’s Degree in Food Science & Technology, Industrial Chemistry, Microbiology, or Beverage Processing.',
-      'Practical knowledge of UNBS food/beverage standards (including US 2037:2024) and HACCP/GMP practices.',
+      'Practical knowledge of UNBS food and beverage quality standards and HACCP/GMP practices.',
       'Strong discipline in laboratory record keeping and shift teamwork.',
     ],
   },
@@ -202,7 +202,7 @@ export const INTERNSHIP_TRACKS = [
   },
   {
     track: 'Food Science & Quality Control',
-    desc: 'Fermentation monitoring, water treatment, hygiene audits & UNBS US 2037:2024 lab documentation.',
+    desc: 'Fermentation monitoring, water treatment, hygiene audits & UNBS quality control documentation.',
   },
   {
     track: 'Accounting, Stores & Procurement',

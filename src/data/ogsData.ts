@@ -44,8 +44,8 @@ export const COMPANY_INFO = {
   phones: ['+256 781 900 336', '+256 779 166 222'],
   whatsappNumber: '256781900336',
   email: 'oyomageneralstoresltd@gmail.com',
-  unbsStandard: 'US 2037:2024',
-  unbsValidity: 'Active UNBS Quality Certification (Valid through Nov 2027)',
+  unbsStandard: 'UNBS Certified',
+  unbsValidity: 'Quality certified by the Uganda National Bureau of Standards',
   hqCoords: { lat: 2.2975, lng: 31.1197 },
 };
 
@@ -66,9 +66,9 @@ export const IMPACT_STATS = [
     detail: 'Wholesale depots serving West Nile, Albertine Graben, Bunyoro, Tooro, and Teso.',
   },
   {
-    value: 'US 2037',
-    label: 'UNBS Certified',
-    detail: 'Certified by Uganda National Bureau of Standards under US 2037:2024 through Nov 2027.',
+    value: '6',
+    label: 'Signature Drinks',
+    detail: 'Kabisa, Gold Force, CHezo, Voyage, Riziki, and Nile Fun crafted in Parombo.',
   },
 ];
 

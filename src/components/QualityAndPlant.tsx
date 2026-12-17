@@ -27,8 +27,8 @@ export const QualityAndPlant: React.FC = () => {
     {
       icon: ShieldCheck,
       step: '03',
-      title: `UNBS Standard (${company.unbsStandard})`,
-      desc: `Every production batch conforms to Uganda National Bureau of Standards ${company.unbsStandard} kombucha quality and safety specifications.`,
+      title: 'UNBS Quality Compliance',
+      desc: 'Every production batch is checked against Uganda National Bureau of Standards hygiene, safety, and consistency requirements.',
     },
     {
       icon: CheckCircle,
@@ -75,8 +75,8 @@ export const QualityAndPlant: React.FC = () => {
                     Uganda National Bureau of Standards
                   </h3>
                   <p className="mt-1 text-xs leading-relaxed text-white/80">
-                    Certified under <strong className="text-white">{company.unbsStandard}</strong>{' '}
-                    — {company.unbsValidity}.
+                    {company.unbsValidity} — ensuring hygienic fermentation, safe bottling, and
+                    dependable taste in every crate.
                   </p>
                 </div>
               </div>
@@ -105,7 +105,7 @@ export const QualityAndPlant: React.FC = () => {
               />
               <div className="p-5">
                 <p className="text-xs font-bold tracking-wider text-[#EAB938] uppercase">
-                  UNBS Certified Scope ({company.unbsStandard})
+                  UNBS Certified Beverages
                 </p>
                 <ul className="mt-3 grid grid-cols-1 gap-1.5 text-xs font-medium text-white/90 sm:grid-cols-2 lg:grid-cols-1">
                   {certifiedBrands.map((item) => (

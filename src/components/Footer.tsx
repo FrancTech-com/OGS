@@ -7,18 +7,21 @@ export const Footer: React.FC = () => {
   const {
     state: { company, beverages },
   } = useCms();
+
   return (
     <footer className="bg-[#081C07] text-white">
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
         <div className="grid gap-10 lg:grid-cols-12">
-          {/* Brand Column */}
+          {/* Brand Column with crisp white plate behind OGS logo */}
           <div className="lg:col-span-4">
-            <Link to="/" className="flex items-center gap-3.5">
-              <img
-                src="/images/ogs-logo.png"
-                alt="Oyoma General Stores (U) Ltd Logo"
-                className="h-14 w-auto object-contain"
-              />
+            <Link to="/" className="inline-flex items-center gap-3.5">
+              <div className="rounded-xl bg-white px-3 py-1.5 shadow-sm">
+                <img
+                  src="/images/ogs-logo.png"
+                  alt="Oyoma General Stores (U) Ltd Logo"
+                  className="h-12 w-auto object-contain"
+                />
+              </div>
               <div>
                 <div className="font-display text-lg font-extrabold text-white">
                   Oyoma General Stores
@@ -31,11 +34,11 @@ export const Footer: React.FC = () => {
 
             <p className="mt-4 text-sm leading-relaxed text-white/75">
               West Nile&apos;s established beverage manufacturer and regional wholesale general
-              merchandise company — producing UNBS-certified alcoholic kombucha drinks from Parombo
-              Town Council for Uganda and neighboring East Africa.
+              merchandise company — producing quality alcoholic kombucha drinks from Parombo Town
+              Council for Uganda and neighboring East Africa.
             </p>
 
-            <div className="mt-5 inline-flex items-center gap-3 rounded-lg border border-[#EAB938]/35 bg-[#0E310B] px-3.5 py-2.5">
+            <div className="mt-5 inline-flex items-center gap-3 rounded-lg border border-white/15 bg-[#0E310B] px-3.5 py-2.5">
               <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded bg-white p-1">
                 <img
                   src="/images/unbs-logo.png"
@@ -45,10 +48,10 @@ export const Footer: React.FC = () => {
               </div>
               <div className="text-left">
                 <div className="text-[11px] font-bold tracking-wide text-[#EAB938] uppercase">
-                  UNBS Certified
+                  UNBS Quality Certified
                 </div>
-                <div className="text-xs font-semibold text-white">
-                  Standard {company.unbsStandard}
+                <div className="text-xs font-medium text-white/85">
+                  Uganda National Bureau of Standards
                 </div>
               </div>
             </div>

@@ -55,7 +55,7 @@ export const DualPillars: React.FC = () => {
                 </li>
                 <li className="flex items-center gap-2.5">
                   <span className="h-1.5 w-1.5 rounded-full bg-[#D4A12A]" />
-                  Verified quality standards under UNBS US 2037:2024
+                  Verified hygiene and quality assurance certified by UNBS
                 </li>
               </ul>
             </div>

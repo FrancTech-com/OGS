@@ -54,21 +54,21 @@ export interface CmsState {
 
 const DEFAULT_ANNOUNCEMENTS: CmsAnnouncement[] = [
   {
-    id: 'unbs-2027',
-    title: 'UNBS Quality Certification Renewed Through November 2027',
-    category: 'Quality & UNBS',
-    date: 'Active Compliance',
-    summary:
-      'Kabisa, Gold Force, Chezza (CHezo), Voyage, and Riziki hold valid Uganda National Bureau of Standards certification under US 2037:2024.',
-    active: true,
-  },
-  {
     id: 'festive-wholesale',
     title: 'Seasonal Crate Wholesale & Regional Distributor Supply Open',
     category: 'Promotion',
     date: 'Trade Notice',
     summary:
-      'Wholesale stockists and regional depots across West Nile, Bunyoro, Tooro, and Teso can now schedule bulk crate deliveries straight from Parombo HQ.',
+      'Wholesale stockists and regional depots across West Nile, Bunyoro, Tooro, and Teso can schedule bulk crate deliveries straight from Parombo HQ.',
+    active: true,
+  },
+  {
+    id: 'cross-border-supply',
+    title: 'Active Supply Across 13+ Ugandan Towns & Border Gateways',
+    category: 'Expansion',
+    date: 'Distribution',
+    summary:
+      'Consistent beverage and general merchandise availability across Parombo, Nebbi, Paidha, Goli, Panyimur, Dei, Pakwach, Arua, Masindi, Fort Portal, and Soroti.',
     active: true,
   },
   {
@@ -82,7 +82,7 @@ const DEFAULT_ANNOUNCEMENTS: CmsAnnouncement[] = [
   },
 ];
 
-const STORAGE_KEY = 'ogs_cms_state_v1';
+const STORAGE_KEY = 'ogs_cms_state_v2';
 
 const getInitialDefaultState = (): CmsState => ({
   company: {

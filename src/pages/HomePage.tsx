@@ -81,8 +81,8 @@ export const HomePage: React.FC = () => {
                 Six Signature Alcoholic Kombucha Brands
               </h2>
               <p className="mt-3 text-base leading-relaxed text-[#353D34]">
-                Crafted with fresh Ugandan ginger and botanicals in Parombo under UNBS certification
-                (<strong className="text-[#0E310B]">{company.unbsStandard}</strong>).
+                Crafted with fresh Ugandan ginger and natural botanicals at our Parombo facility,
+                backed by UNBS quality assurance.
               </p>
             </div>
             <Link
@@ -109,7 +109,7 @@ export const HomePage: React.FC = () => {
                     alt="UNBS Logo"
                     className="h-6 w-auto object-contain"
                   />
-                  <span>UNBS Certified Lineup · {company.unbsStandard}</span>
+                  <span>UNBS Quality Certified Collection</span>
                 </div>
                 <h3 className="mt-4 font-display text-2xl font-bold text-[#0E310B]">
                   From Flagship Kabisa to Crisp Nile Fun
@@ -167,8 +167,8 @@ export const HomePage: React.FC = () => {
                       Parombo Beverage Manufacturing
                     </h3>
                     <p className="mt-1 text-xs leading-relaxed text-white/75">
-                      Located at Nyarugalu Central Ward, Alengo Road, producing UNBS{' '}
-                      {company.unbsStandard} certified kombucha beverages.
+                      Located at Nyarugalu Central Ward, Alengo Road, producing UNBS-certified
+                      alcoholic kombucha beverages.
                     </p>
                   </div>
                 </div>

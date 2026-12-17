@@ -164,11 +164,13 @@ export const AdminCmsPage: React.FC = () => {
       <section className="min-h-screen bg-[#0E310B] px-4 pt-28 pb-16">
         <div className="mx-auto max-w-md overflow-hidden rounded-2xl border border-[#EAB938]/30 bg-white shadow-2xl">
           <div className="bg-[#081C07] px-7 py-6 text-center text-white">
-            <img
-              src="/images/ogs-logo.png"
-              alt="Oyoma General Stores Logo"
-              className="mx-auto h-16 w-auto object-contain"
-            />
+            <div className="mx-auto inline-flex rounded-xl bg-white px-4 py-2 shadow-sm">
+              <img
+                src="/images/ogs-logo.png"
+                alt="Oyoma General Stores Logo"
+                className="h-14 w-auto object-contain"
+              />
+            </div>
             <p className="mt-3 text-xs font-bold tracking-wider text-[#EAB938] uppercase">
               Staff Content Management System
             </p>
@@ -548,7 +550,7 @@ export const AdminCmsPage: React.FC = () => {
                             </h3>
                             {drink.unbsCertified && (
                               <span className="inline-flex items-center gap-1 rounded bg-[#1E5818]/10 px-2 py-0.5 text-[10px] font-bold text-[#1E5818]">
-                                UNBS {drink.unbsCode || 'Certified'}
+                                UNBS Certified
                               </span>
                             )}
                             {drink.isFlagship && (
@@ -1151,7 +1153,6 @@ function createEmptyBeverage(): BeverageProduct {
     tagline: '',
     category: 'ginger',
     unbsCertified: true,
-    unbsCode: 'US 2037:2024',
     isFlagship: false,
     image: '/images/bottles/kabisa.png',
     pedestalBg: 'from-[#F5ECD8] to-[#EAE0C9]',
