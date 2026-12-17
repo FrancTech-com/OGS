@@ -1,0 +1,74 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@theme {
+  --font-display: "Montserrat", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+
+  --color-forest-950: #081C07;
+  --color-forest-900: #0E310B;
+  --color-forest-800: #154211;
+  --color-forest-700: #1E5818;
+
+  --color-gold-300: #F4D271;
+  --color-gold-400: #EAB938;
+  --color-gold-500: #D4A12A;
+  --color-gold-600: #A87914;
+
+  --color-crimson-600: #C21C22;
+
+  --color-stone-50: #F8F7F4;
+  --color-stone-100: #F1EFE9;
+  --color-stone-200: #E3DFD6;
+  --color-stone-300: #D0C9BC;
+
+  --color-ink-900: #181C17;
+  --color-ink-700: #353D34;
+  --color-ink-500: #5E675C;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+}
+
+/* Leaflet map refinements to integrate cleanly with corporate UI */
+.leaflet-container {
+  font-family: var(--font-sans);
+  background: #e6ebe4;
+  z-index: 10;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 14px;
+  box-shadow: 0 12px 28px rgba(8, 28, 7, 0.18);
+  border: 1px solid #e3dfd6;
+  padding: 2px;
+}
+
+.leaflet-popup-content {
+  margin: 12px 14px;
+  line-height: 1.45;
+}
+
+.ogs-map-tooltip {
+  background: #0e310b;
+  color: #ffffff;
+  border: 1px solid #eab938;
+  border-radius: 6px;
+  padding: 2px 7px;
+  font-size: 11px;
+  font-weight: 700;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+.ogs-map-tooltip::before {
+  border-top-color: #eab938;
+}
